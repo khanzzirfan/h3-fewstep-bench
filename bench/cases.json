@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "notes": "Paths are relative to the repo root. Reference images live in assets/ (see README). Prompts are versioned here. 24 fps; frames follow tela's 17k+5 rule (124 = 5.2 s, 243 = 10.1 s). cast maps a name to its 0-based index in refs; product is the product ref index or null; product_windows are the seconds where it must be on screen (shot times + about 1 s of H3 timing drift; default the whole clip).",
+  "defaults": {
+    "size": "768x1344",
+    "seed": 42,
+    "steps": 6,
+    "ref_size": "0.92mp",
+    "audio": "generate"
+  },
+  "cases": [
+    {
+      "id": "aisyah-tex-10s",
+      "film": "aisyah-tex",
+      "tags": [
+        "sheet-film",
+        "dialogue",
+        "two-cast"
+      ],
+      "prompt": "bench/prompts/aisyah-tex-10s.txt",
+      "refs": [
+        "assets/aisyah-tex/storyboard.png",
+        "assets/aisyah-tex/aisyah.png",
+        "assets/aisyah-tex/tex.png",
+        "assets/aisyah-tex/location.png"
+      ],
+      "cast": {
+        "AISYAH": 1,
+        "TEX": 2
+      },
+      "product": null,
+      "frames": 243
+    },
+    {
+      "id": "aisyah-tex-5s",
+      "film": "aisyah-tex",
+      "tags": [
+        "sheet-film",
+        "dialogue",
+        "two-cast"
+      ],
+      "prompt": "bench/prompts/aisyah-tex-5s.txt",
+      "refs": [
+        "assets/aisyah-tex/storyboard.png",
+        "assets/aisyah-tex/aisyah.png",
+        "assets/aisyah-tex/tex.png",
+        "assets/aisyah-tex/location.png"
+      ],
+      "cast": {
+        "AISYAH": 1,
+        "TEX": 2
+      },
+      "product": null,
+      "frames": 124
+    },
+    {
+      "id": "habik-leila-10s",
+      "film": "habik",
+      "tags": [
+        "sheet-film",
+        "product",
+        "dialogue"
+      ],
+      "prompt": "bench/prompts/habik-leila-10s.txt",
+      "refs": [
+        "assets/habik/storyboard.png",
+        "assets/habik/leila.png",
+        "assets/habik/bottle.jpg",
+        "assets/habik/arcade.png"
+      ],
+      "cast": {
+        "LEILA": 1
+      },
+      "product": 2,
+      "product_windows": [
+        [
+          0,
+          5
+        ],
+        [
+          6.5,
+          9.5
+        ]
+      ],
+      "frames": 243
+    },
+    {
+      "id": "habik-leila-5s",
+      "film": "habik",
+      "tags": [
+        "sheet-film",
+        "product",
+        "dialogue"
+      ],
+      "prompt": "bench/prompts/habik-leila-5s.txt",
+      "refs": [
+        "assets/habik/storyboard.png",
+        "assets/habik/leila.png",
+        "assets/habik/bottle.jpg",
+        "assets/habik/arcade.png"
+      ],
+      "cast": {
+        "LEILA": 1
+      },
+      "product": 2,
+      "product_windows": [
+        [
+          0,
+          5
+        ]
+      ],
+      "frames": 124
+    },
+    {
+      "id": "habik-bottle-5s",
+      "film": "habik",
+      "tags": [
+        "product",
+        "no-speech"
+      ],
+      "prompt": "bench/prompts/habik-bottle-5s.txt",
+      "refs": [
+        "assets/habik/bottle.jpg",
+        "assets/habik/arcade.png"
+      ],
+      "cast": {},
+      "product": 0,
+      "frames": 124
+    },
+    {
+      "id": "coffee-host-10s",
+      "film": "coffee",
+      "tags": [
+        "sheet-film",
+        "product",
+        "dialogue"
+      ],
+      "prompt": "bench/prompts/coffee-host-10s.txt",
+      "refs": [
+        "assets/coffee/storyboard.png",
+        "assets/coffee/host.png",
+        "assets/coffee/machine.png",
+        "assets/coffee/kitchen.png"
+      ],
+      "cast": {
+        "HOST": 1
+      },
+      "product": 2,
+      "product_windows": [
+        [
+          2,
+          6
+        ]
+      ],
+      "frames": 243
+    },
+    {
+      "id": "coffee-host-5s",
+      "film": "coffee",
+      "tags": [
+        "product",
+        "dialogue"
+      ],
+      "prompt": "bench/prompts/coffee-host-5s.txt",
+      "refs": [
+        "assets/coffee/host.png",
+        "assets/coffee/machine.png",
+        "assets/coffee/kitchen.png"
+      ],
+      "cast": {
+        "HOST": 0
+      },
+      "product": 1,
+      "frames": 124
+    },
+    {
+      "id": "presenter-solo-5s",
+      "film": "presenter",
+      "tags": [
+        "dialogue",
+        "single-ref"
+      ],
+      "prompt": "bench/prompts/presenter-solo-5s.txt",
+      "refs": [
+        "assets/habik/presenter.png"
+      ],
+      "cast": {
+        "PRESENTER": 0
+      },
+      "product": null,
+      "frames": 124
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+ "notes": "Size: UltraFrame 3-step + INT4 text on g6.xlarge (L4, 16 GB RAM).",
+ "base": [
+  "--checkpoint",
+  "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "--quant",
+  "dit=int8",
+  "--quant",
+  "vae-video-dec=int8",
+  "--spark",
+  "on",
+  "--spark-topk",
+  "0.15",
+  "--spark-warmup",
+  "0.12",
+  "--audio",
+  "generate",
+  "--preview",
+  "off",
+  "--lora",
+  "none"
+ ],
+ "bases": {
+  "nvfp4": [
+   "--checkpoint",
+   "minimax-h3-ref2va-nvfp4.safetensors",
+   "--quant",
+   "dit=nvfp4",
+   "--quant",
+   "vae-video-dec=int8",
+   "--spark",
+   "on",
+   "--spark-topk",
+   "0.15",
+   "--spark-warmup",
+   "0.12",
+   "--audio",
+   "generate",
+   "--preview",
+   "off",
+   "--lora",
+   "none"
+  ]
+ },
+ "loras": {
+  "none": "none"
+ },
+ "knots": {},
+ "runs": [
+  {
+   "name": "uf3-habik-s42-text4",
+   "case": "habik-leila-10s",
+   "lora": "none",
+   "knots": null,
+   "seed": 42,
+   "extra": [
+    "--dwd-adapter",
+    "/opt/models/loras/DWD_Ultraframe.safetensors",
+    "--sampler",
+    "piflow",
+    "--steps",
+    "3",
+    "--shift",
+    "12/3",
+    "--cfg",
+    "1.0",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors"
+   ]
+  },
+  {
+   "name": "uf3-coffee-s42-text4",
+   "case": "coffee-host-10s",
+   "lora": "none",
+   "knots": null,
+   "seed": 42,
+   "extra": [
+    "--dwd-adapter",
+    "/opt/models/loras/DWD_Ultraframe.safetensors",
+    "--sampler",
+    "piflow",
+    "--steps",
+    "3",
+    "--shift",
+    "12/3",
+    "--cfg",
+    "1.0",
+    "--text-encoder",
+    "qwen3vl_32b_minimax_h3_int4.safetensors"
+   ]
+  }
+ ],
+ "weights": [
+  [
+   "Comfy-Org/MiniMax-H3",
+   "diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+   "diffusion_models"
+  ],
+  [
+   "Comfy-Org/MiniMax-H3",
+   "vae/minimax_h3_video_vae_int8_convrot.safetensors",
+   "vae"
+  ],
+  [
+   "Comfy-Org/MiniMax-H3",
+   "vae/minimax_h3_audio_vae_fp32.safetensors",
+   "vae"
+  ],
+  [
+   "Relic-Studios/DWD-UltraFrame",
+   "DWD_Ultraframe.safetensors",
+   "loras"
+  ],
+  [
+   "sfumato-ai/MiniMax-H3-INT4",
+   "text_encoders/qwen3vl_32b_minimax_h3_int4.safetensors",
+   "text_encoders"
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+<Picture 1> is a storyboard sequence showing the shots of one short film. Use it only as story and design reference. <Picture 2> is AISYAH, a Malaysian woman of 30 with warm brown skin in a brown hijab and olive-green top, the ticket seller. <Picture 3> is TEX, a loud American tourist in a tan cowboy hat, denim vest and red plaid shirt. <Picture 4> is the ticket-counter location. Match both faces and the location exactly to the pictures in every shot.
+
+Exactly 2 shots joined by one hard cut across the 5 seconds. Never show the grid, panels, borders, labels or text; every shot is a single full-frame image.
+
+Live-action cinematic film, anamorphic lenses, 35mm film grain, shallow depth of field, native audio with clear lip-synced English dialogue. In each shot only the person speaking moves their mouth, and they start speaking in the first moments of the shot. Faint busy bus-terminal ambience, no music.
+
+SHOT 1 (0-2.5s): over TEX's shoulder, AISYAH taps the printed fare chart behind the glass and says patiently in a soft Malaysian English accent: "It says thirty, sir." HARD CUT. SHOT 2 (2.5-5s): close-up of TEX squinting at the chart, then he grins and says in a broad Texan drawl: "Well, I'll be darned."
+
+AISYAH and TEX wear the same clothes, hair and accessories in every shot.
+
+No text, no subtitles, no watermark.

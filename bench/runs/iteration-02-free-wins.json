@@ -1,0 +1,159 @@
+{
+ "notes": "Free speed wins on one L4 (text encoder precision, Spark, steps).",
+ "base": [
+  "--checkpoint",
+  "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+  "--quant",
+  "dit=int8",
+  "--quant",
+  "vae-video-dec=int8",
+  "--spark",
+  "on",
+  "--audio",
+  "generate",
+  "--preview",
+  "off",
+  "--lora",
+  "none"
+ ],
+ "loras": {
+  "pika6": "pika_h3_flex_ref2va_v1_bf16.safetensors:1.0",
+  "turbo4": "pika_h3_flex_turbo_4step_ref2va.safetensors:1.0",
+  "turbo2": "pika_h3_flex_turbo_2step_draft_ref2va.safetensors:1.0"
+ },
+ "knots": {
+  "pika6": "1.0,0.972973,0.923077,0.8,0.571429,0.333333,0.0",
+  "simple4": "1.0,0.972973,0.923077,0.8,0.0",
+  "simple2": "1.0,0.923077,0.0"
+ },
+ "runs": [
+  {
+   "name": "t4-aisyah-s42",
+   "case": "aisyah-tex-10s",
+   "lora": "turbo4",
+   "knots": "simple4",
+   "seed": 42
+  },
+  {
+   "name": "t2-aisyah-s42",
+   "case": "aisyah-tex-10s",
+   "lora": "turbo2",
+   "knots": "simple2",
+   "seed": 42
+  },
+  {
+   "name": "p6-habik-s42",
+   "case": "habik-leila-10s",
+   "lora": "pika6",
+   "knots": "pika6",
+   "seed": 42
+  },
+  {
+   "name": "t4-habik-s42",
+   "case": "habik-leila-10s",
+   "lora": "turbo4",
+   "knots": "simple4",
+   "seed": 42
+  },
+  {
+   "name": "t4-aisyah-s7",
+   "case": "aisyah-tex-10s",
+   "lora": "turbo4",
+   "knots": "simple4",
+   "seed": 7
+  },
+  {
+   "name": "p6-aisyah-s7",
+   "case": "aisyah-tex-10s",
+   "lora": "pika6",
+   "knots": "pika6",
+   "seed": 7
+  },
+  {
+   "name": "t4-aisyah-s42-taylor",
+   "case": "aisyah-tex-10s",
+   "lora": "turbo4",
+   "knots": "simple4",
+   "seed": 42,
+   "extra": [
+    "--step-cache",
+    "taylor"
+   ]
+  },
+  {
+   "name": "t4-aisyah-s42-spark15",
+   "case": "aisyah-tex-10s",
+   "lora": "turbo4",
+   "knots": "simple4",
+   "seed": 42,
+   "extra": [
+    "--spark-topk",
+    "0.15",
+    "--spark-warmup",
+    "0.12"
+   ]
+  },
+  {
+   "name": "t2-habik-s42",
+   "case": "habik-leila-10s",
+   "lora": "turbo2",
+   "knots": "simple2",
+   "seed": 42
+  },
+  {
+   "name": "t4-aisyah-s42-text4",
+   "case": "aisyah-tex-10s",
+   "lora": "turbo4",
+   "knots": "simple4",
+   "seed": 42,
+   "extra": [
+    "--quant",
+    "text=int4"
+   ]
+  },
+  {
+   "name": "p6-aisyah-s42-repro",
+   "case": "aisyah-tex-10s",
+   "lora": "pika6",
+   "knots": "pika6",
+   "seed": 42
+  }
+ ],
+ "weights": [
+  [
+   "Comfy-Org/MiniMax-H3",
+   "diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+   "diffusion_models"
+  ],
+  [
+   "Comfy-Org/MiniMax-H3",
+   "text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+   "text_encoders"
+  ],
+  [
+   "Comfy-Org/MiniMax-H3",
+   "vae/minimax_h3_video_vae_int8_convrot.safetensors",
+   "vae"
+  ],
+  [
+   "Comfy-Org/MiniMax-H3",
+   "vae/minimax_h3_audio_vae_fp32.safetensors",
+   "vae"
+  ],
+  [
+   "Comfy-Org/MiniMax-H3",
+   "loras/pika_h3_flex_ref2va_v1_bf16.safetensors",
+   "loras"
+  ],
+  [
+   "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+   "pika_h3_flex_turbo_4step_ref2va.safetensors",
+   "loras"
+  ],
+  [
+   "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+   "pika_h3_flex_turbo_2step_draft_ref2va.safetensors",
+   "loras"
+  ]
+ ]
+}
