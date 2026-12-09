@@ -112,3 +112,18 @@ Notes: 1.83x faster than the L4 (258.6 s) at about the same cost per clip ($0.05
 fails: tela v0.5.8 folds DWD adapters and refuses to fold into the pre-quantized NVFP4 checkpoint.
 Iteration-05 (g6.xlarge, 16 GB RAM) did not run: no Sydney spot capacity in any AZ for 21 min at caps $0.85/$0.98;
 nothing billed.
+
+## 2026-12-09 — eye audit of every clip (no new runs, $0)
+
+Every clip in iterations 02, 03, 04 and 06 was viewed as a 1 fps contact sheet. The seam score misses
+storyboard stacks with soft panel borders. Corrections (past rows above are left as scored):
+
+| Run | Seam score said | By eye |
+|---|---|---|
+| p6-aisyah-s42 (iteration-03, v0.5.8) | grid no (1.93), open no | **panels stacked for the whole clip** |
+| af4-aisyah-s42 (iteration-03) | grid no (1.74), open yes | **panels for the first ~4 s**, then clean |
+| af4-aisyah-s123-text4 (iteration-04) | grid no (2.09), open no | **panels stacked for the whole clip** |
+
+All other verdicts agree with the eye: t4-aisyah s42/s7/s42-text4 on v0.5.8 leak the whole clip; v0.4.27 6-step s42
+and 2-step s42 stack for the first ~2 s; every Habik, Coffee, UltraFrame and af4-aisyah-s7 clip is clean. The paper
+uses the eye verdicts for its grid columns.

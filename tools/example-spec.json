@@ -1,0 +1,70 @@
+{
+ "title": "Five few-step methods, one picture sheet",
+ "subtitle": "MiniMax-H3 Ref2VA \u00b7 same prompt, pictures and seed (42) \u00b7 10 s 768x1344 \u00b7 one NVIDIA L4 \u00b7 tela v0.5.8",
+ "footer": "github.com/khanzzirfan/h3-fewstep-bench",
+ "inputs": {
+  "seconds": 4,
+  "title": "Inputs: four pictures and a script with five quoted lines",
+  "items": [
+   {
+    "image": "../assets/aisyah-tex/storyboard.png",
+    "label": "<Picture 1> storyboard"
+   },
+   {
+    "image": "../assets/aisyah-tex/aisyah.png",
+    "label": "<Picture 2> AISYAH"
+   },
+   {
+    "image": "../assets/aisyah-tex/tex.png",
+    "label": "<Picture 3> TEX"
+   },
+   {
+    "image": "../assets/aisyah-tex/location.png",
+    "label": "<Picture 4> location"
+   }
+  ],
+  "note": "\"Follow the sequence in <Picture 1> panel by panel ... as exactly 5 shots\"  -  every method gets this same prompt."
+ },
+ "panels": [
+  {
+   "clip": "../runs-out/clips/p6-aisyah-s42.mp4",
+   "label": "Pika Flex 6-step (baseline)",
+   "stats": "503 s render \u00b7 5/5 lines",
+   "badge": "storyboard grid leaks",
+   "ok": false
+  },
+  {
+   "clip": "../runs-out/clips/t4-aisyah-s42.mp4",
+   "label": "Pika Turbo 4-step",
+   "stats": "376 s render \u00b7 5/5 lines",
+   "badge": "storyboard grid leaks",
+   "ok": false
+  },
+  {
+   "clip": "../runs-out/clips/af4-aisyah-s42.mp4",
+   "label": "AnyFlow 2.0 4-step",
+   "stats": "379 s render \u00b7 5/5 lines",
+   "badge": "panels for first 4 s",
+   "ok": false
+  },
+  {
+   "clip": "../runs-out/clips/uf4-aisyah-s42.mp4",
+   "label": "DWD UltraFrame 4-step",
+   "stats": "353 s render \u00b7 5/5 lines",
+   "badge": "clean",
+   "ok": true
+  },
+  {
+   "clip": "../runs-out/clips/uf3-aisyah-s42.mp4",
+   "label": "DWD UltraFrame 3-step",
+   "stats": "290 s render \u00b7 5/5 lines",
+   "badge": "clean, fastest",
+   "ok": true,
+   "audio": true
+  }
+ ],
+ "times": [
+  0.5,
+  4.5
+ ]
+}
