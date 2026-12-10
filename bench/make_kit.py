@@ -24,7 +24,7 @@ def run_args(spec: dict, run: dict, case: dict, defaults: dict) -> list[str]:
         refs += ["--ref", f"$DATA/{cid}/p{i}{Path(ref).suffix}:{defaults['ref_size']}"]
     sched = ["--knots", spec["knots"][run["knots"]]] if run.get("knots") else []  # else: sampler flags in "extra"
     base = spec["bases"][run["base"]] if run.get("base") else spec["base"]  # per-run base, e.g. an NVFP4 checkpoint
-    args = list(base) + ["--lora", spec["loras"][run["lora"]]] + sched + ["--size", defaults["size"], "--frames", str(case["frames"]),
+    args = list(base) + ["--lora", spec["loras"][run["lora"]]] + sched + ["--size", case.get("size", defaults["size"]), "--frames", str(case["frames"]),
                                  "--seed", str(run.get("seed", defaults["seed"])),
                                  "--prompt", f"@$DATA/{cid}/prompt.txt"] + refs + list(run.get("extra", []))
     bad = [a for a in args if any(c.isspace() for c in a)]

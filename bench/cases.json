@@ -189,6 +189,184 @@
       },
       "product": null,
       "frames": 124
+    },
+    {
+      "id": "habik-leila-10s-h3g-portrait",
+      "film": "habik",
+      "tags": [
+        "sheet-film",
+        "product",
+        "dialogue",
+        "h3-guide-prompt",
+        "portrait"
+      ],
+      "prompt": "bench/prompts/h3guide/habik-leila-10s-portrait.txt",
+      "refs": [
+        "assets/habik/storyboard.png",
+        "assets/habik/leila.png",
+        "assets/habik/bottle.jpg",
+        "assets/habik/arcade.png"
+      ],
+      "cast": {
+        "LEILA": 1
+      },
+      "product": 2,
+      "product_windows": [
+        [
+          0,
+          5
+        ],
+        [
+          6.5,
+          9.5
+        ]
+      ],
+      "frames": 243,
+      "size": "768x1344"
+    },
+    {
+      "id": "habik-leila-10s-h3g-landscape",
+      "film": "habik",
+      "tags": [
+        "sheet-film",
+        "product",
+        "dialogue",
+        "h3-guide-prompt",
+        "landscape"
+      ],
+      "prompt": "bench/prompts/h3guide/habik-leila-10s-landscape.txt",
+      "refs": [
+        "assets/habik/storyboard.png",
+        "assets/habik/leila.png",
+        "assets/habik/bottle.jpg",
+        "assets/habik/arcade.png"
+      ],
+      "cast": {
+        "LEILA": 1
+      },
+      "product": 2,
+      "product_windows": [
+        [
+          0,
+          5
+        ],
+        [
+          6.5,
+          9.5
+        ]
+      ],
+      "frames": 243,
+      "size": "1344x768"
+    },
+    {
+      "id": "aisyah-tex-10s-h3g-portrait",
+      "film": "aisyah-tex",
+      "tags": [
+        "sheet-film",
+        "dialogue",
+        "two-cast",
+        "h3-guide-prompt",
+        "portrait"
+      ],
+      "prompt": "bench/prompts/h3guide/aisyah-tex-10s-portrait.txt",
+      "refs": [
+        "assets/aisyah-tex/storyboard.png",
+        "assets/aisyah-tex/aisyah.png",
+        "assets/aisyah-tex/tex.png",
+        "assets/aisyah-tex/location.png"
+      ],
+      "cast": {
+        "AISYAH": 1,
+        "TEX": 2
+      },
+      "product": null,
+      "frames": 243,
+      "size": "768x1344"
+    },
+    {
+      "id": "aisyah-tex-10s-h3g-landscape",
+      "film": "aisyah-tex",
+      "tags": [
+        "sheet-film",
+        "dialogue",
+        "two-cast",
+        "h3-guide-prompt",
+        "landscape"
+      ],
+      "prompt": "bench/prompts/h3guide/aisyah-tex-10s-landscape.txt",
+      "refs": [
+        "assets/aisyah-tex/storyboard.png",
+        "assets/aisyah-tex/aisyah.png",
+        "assets/aisyah-tex/tex.png",
+        "assets/aisyah-tex/location.png"
+      ],
+      "cast": {
+        "AISYAH": 1,
+        "TEX": 2
+      },
+      "product": null,
+      "frames": 243,
+      "size": "1344x768"
+    },
+    {
+      "id": "coffee-host-10s-h3g-portrait",
+      "film": "coffee",
+      "tags": [
+        "sheet-film",
+        "product",
+        "dialogue",
+        "h3-guide-prompt",
+        "portrait"
+      ],
+      "prompt": "bench/prompts/h3guide/coffee-host-10s-portrait.txt",
+      "refs": [
+        "assets/coffee/storyboard.png",
+        "assets/coffee/host.png",
+        "assets/coffee/machine.png",
+        "assets/coffee/kitchen.png"
+      ],
+      "cast": {
+        "HOST": 1
+      },
+      "product": 2,
+      "product_windows": [
+        [
+          2,
+          6
+        ]
+      ],
+      "frames": 243,
+      "size": "768x1344"
+    },
+    {
+      "id": "coffee-host-10s-h3g-landscape",
+      "film": "coffee",
+      "tags": [
+        "sheet-film",
+        "product",
+        "dialogue",
+        "h3-guide-prompt",
+        "landscape"
+      ],
+      "prompt": "bench/prompts/h3guide/coffee-host-10s-landscape.txt",
+      "refs": [
+        "assets/coffee/storyboard.png",
+        "assets/coffee/host.png",
+        "assets/coffee/machine.png",
+        "assets/coffee/kitchen.png"
+      ],
+      "cast": {
+        "HOST": 1
+      },
+      "product": 2,
+      "product_windows": [
+        [
+          2,
+          6
+        ]
+      ],
+      "frames": 243,
+      "size": "1344x768"
     }
   ]
 }

@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is HOST from <Picture 2>: a woman in her early 30s with light brown hair pulled back in a low ponytail, light freckles, small gold hoop earrings and a plain oatmeal crew-neck t-shirt.
+<Subject 2> is the espresso machine in <Picture 3>: a brushed stainless-steel body with matte black side panels, a round pressure gauge, a chrome portafilter with a wooden handle, a steam wand and a drip tray. It carries no text, wordmark or logo.
+<Subject 3> is the home kitchen in <Picture 4>: a lived-in morning kitchen with the machine on a wooden counter, a window to one side and a plant behind.
+<Picture 1> is a storyboard reference for [Shot 1] to [Shot 5]: five panels read left to right, top to bottom, defining viewpoint, subject placement and shot order only; the panels themselves never appear in the video.
+
+summary:
+[reference generation] A five-shot, ten-second UGC selfie video in which <Subject 1> shows off <Subject 2> in <Subject 3>: a confession, the machine pulling a shot, the pour, the cup raised to camera, and a closing line. <Picture 1> plans the shot order and framing; the host, machine and kitchen keep their reference appearance in every shot.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3], [Shot 4], [Shot 5]): fully_preserved - her face, freckles, low ponytail, gold hoops and oatmeal t-shirt are retained.
+<Subject 2> (appears in [Shot 2], [Shot 3]): fully_preserved - the stainless body, black panels, gauge, chrome portafilter with wooden handle, steam wand and drip tray are retained.
+<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3], [Shot 4], [Shot 5]): fully_preserved - the wooden counter, window light and plant are retained.
+<Picture 1>: weak_reference - only shot order, viewpoint and subject placement are followed; no grid, panel, border, label or text is ever visible.
+
+detailed_description:
+The target video is an authentic UGC selfie video shot on a phone front camera, composed for a vertical 9:16 portrait frame, handheld, with soft natural window light and warm neutral tones. Every shot is one single full-frame image; there are no on-screen text, subtitles or watermark. Only HOST speaks, straight to camera, and she starts each line in the first moment of the shot.
+[Shot 1] A selfie-framed medium close-up in <Subject 3>, the morning kitchen with a window to one side and a plant behind. The tall frame is filled by the face and shoulders, centred. <Subject 1> (S1), the woman with a low light-brown ponytail, freckles, gold hoops and an oatmeal t-shirt, holds a small deadpan grin into the lens and says, <d>[English] Okay, confession. I stopped buying coffee out.</d>
+[Shot 2] At 00:02.000, the shot cuts to a medium shot at the wooden counter. The tall frame holds the subject centred from the waist up. <Subject 1> (S1) reaches to start <Subject 2>, the brushed stainless-steel espresso machine with black side panels, round gauge and chrome portafilter with a wooden handle, and says, <d>[English] This thing pulls a proper shot in thirty seconds.</d>
+[Shot 3] At 00:04.000, the shot cuts tight on the espresso stream from the portafilter of <Subject 2> filling a small cup on the drip tray. The tall frame centres the object with space above it. <Subject 1> (S1) leans in at the edge of frame and whispers, <d>[English] Listen to that.</d>
+[Shot 4] At 00:06.000, the shot cuts to <Subject 1> lifting the small cup toward the lens, silent and smiling. The tall frame is filled by the face and shoulders, centred.
+[Shot 5] At 00:08.000, the shot cuts back to selfie framing. The tall frame is filled by the face and shoulders, centred. <Subject 1> (S1) gives a relaxed shrug and says, <d>[English] Honestly? Best money I have spent all year.</d> She wears the same clothes and hair as in every earlier shot.
+
+overall_soundscape:
+Quiet kitchen room tone throughout, with the hiss of the machine and the pour of an espresso shot in [Shot 2] and [Shot 3].
+
+non_diegetic_music:
+N/A

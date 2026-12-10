@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is AISYAH from <Picture 2>: a Malaysian woman of 30 with warm brown skin, wearing a brown hijab and an olive-green top; she is the ticket seller.
+<Subject 2> is TEX from <Picture 3>: a loud American tourist in a tan cowboy hat, denim vest and red plaid shirt.
+<Subject 3> is the bus-terminal ticket-counter location in <Picture 4>.
+<Picture 1> is a storyboard reference for [Shot 1] to [Shot 5]: six panels read left to right, top to bottom, defining viewpoint, subject placement and shot order only; the panels themselves never appear in the video.
+
+summary:
+[reference generation] A five-shot, ten-second comedy exchange at <Subject 3>: <Subject 2> asks <Subject 1> the price of a ticket to Malacca, mishears "thirty" as "thirteen", and is politely corrected. <Picture 1> plans the shot order and framing; both people and the counter keep their reference appearance in every shot.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 3], [Shot 5]): fully_preserved - her face, warm brown skin, brown hijab and olive-green top are retained.
+<Subject 2> (appears in [Shot 1], [Shot 2], [Shot 4]): fully_preserved - his face, tan cowboy hat, denim vest and red plaid shirt are retained.
+<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3], [Shot 4], [Shot 5]): fully_preserved - the ticket counter, glass and terminal surroundings are retained.
+<Picture 1>: weak_reference - only shot order, viewpoint and subject placement are followed; no grid, panel, border, label or text is ever visible.
+
+detailed_description:
+The target video is a live-action cinematic comedy, composed for a horizontal 16:9 landscape frame, shot on anamorphic lenses with 35mm film grain and shallow depth of field. Every shot is one single full-frame image; there are no on-screen text, subtitles or watermark. In each shot only the person speaking moves their mouth, and they start speaking in the first moments of the shot.
+[Shot 1] A medium shot at <Subject 3>, the ticket counter, seen from the seller's side of the glass. The wide frame places the subject on one third with the surroundings visible across the width. <Subject 2> (S1), the tourist in a tan cowboy hat, denim vest and red plaid shirt, slaps the counter, waves hello with a huge grin and says loudly in a broad Texan drawl, <d>[English] Howdy!</d>
+[Shot 2] At 00:02.000, the shot cuts to a closer shot of <Subject 2> (S1) leaning toward the glass. The wide frame holds the face and shoulders on one third with soft background across the rest. He says, <d>[English] One ticket to Malacca, how much?</d>
+[Shot 3] At 00:04.000, the shot cuts to a reverse medium close-up of <Subject 1> (S2), the woman in a brown hijab and olive-green top, behind the counter. The wide frame holds the face and shoulders on one third with soft background across the rest. She holds up three fingers, then makes a zero with her hand, and says politely in a soft Malaysian English accent, <d>[English] Thirty ringgit.</d>
+[Shot 4] At 00:06.000, the shot cuts back to <Subject 2> (S1). The wide frame places the subject on one third with the surroundings visible across the width. He proudly lays banknotes on the counter and says, delighted, <d>[English] Thirteen? Great price!</d>
+[Shot 5] At 00:08.000, the shot cuts to <Subject 1> (S2) behind the counter. The wide frame places the subject on one third with the surroundings visible across the width. She shakes her head, still smiling, and says, <d>[English] No sir. Thirty!</d> Behind her a silent colleague chews a curry puff. Both keep the same clothes and accessories as in every earlier shot.
+
+overall_soundscape:
+Faint busy bus-terminal ambience, distant announcements and footsteps continue throughout the video.
+
+non_diegetic_music:
+N/A

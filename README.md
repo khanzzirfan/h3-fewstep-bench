@@ -12,7 +12,35 @@ leak, identity, spoken lines and whether a hand-held product stays on screen.
 
 *Click for the video with sound (inputs first, then all five methods playing together).*
 
-## What we found
+## Update 2026-12-10: the prompt format changes the AnyFlow result
+
+Yuchao Gu (AnyFlow 2.0) pointed out that our prompts use `<Picture N>` with timed SHOT lines rather than the
+six-section structure in MiniMax's official
+[Ref2VA prompt guide](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md),
+and that all our clips are portrait (768x1344), while AnyFlow's own evaluation is mostly landscape (1344x768). We reran
+AnyFlow 2.0 4-step and UltraFrame 3-step on Habik, Aisyah/Tex and Coffee at seeds 42 and 123, using the six-section
+prompt in both sizes. That makes 24 clips, and every one was checked by eye. The pictures, story, lines, weights and
+flags did not change. Prompts are in [`bench/prompts/h3guide/`](bench/prompts/h3guide/), and the run lists are
+`bench/runs/iteration-07..09`.
+
+| AnyFlow 2.0 4-step, same seed | Our old prompt (768x1344) | Six-section, 768x1344 | Six-section, 1344x768 |
+| --- | --- | --- | --- |
+| Aisyah/Tex seed 42, grid | panels for the first ~4 s | clean | clean |
+| Aisyah/Tex seed 123, grid | panels stacked, whole clip | ghost duplicate for the first ~2 s | clean |
+| Habik seed 42, bottle in hand 0-5 s (eye) | ~2/10 frames | ~9/10 | ~8/10 |
+| Habik seed 123, bottle in hand 0-5 s (eye) | ~6/10 | ~8/10 | ~9/10 |
+
+With the official format, AnyFlow is clean on 11 of 12 clips, keeps the bottle in hand and hears every line. Its speed
+is unchanged (351-359 s). UltraFrame stays clean on all 12. Portrait versus landscape made no consistent difference
+here. **The AnyFlow grid-leak and product-loss numbers below were measured with our older prompt format, so read them
+as that, not as AnyFlow's ceiling.** Full table: [`results/RESULTS.md`](results/RESULTS.md).
+
+| | |
+| --- | --- |
+| [![Aisyah s123 prompt format](media/aisyah-s123-prompt-format.jpg)](media/aisyah-s123-prompt-format.mp4) | [![Habik s42 prompt format](media/habik-s42-prompt-format.jpg)](media/habik-s42-prompt-format.mp4) |
+| **Grid leak:** old prompt vs six-section, portrait and landscape | **Bottle in hand:** old prompt vs six-section |
+
+## What we found (original prompt format)
 
 | Method (tela v0.5.8, one L4) | Render, 10 s clip | Storyboard grid (Aisyah/Tex sheet) | Bottle in hand (Habik) |
 | --- | --- | --- | --- |

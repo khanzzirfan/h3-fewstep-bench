@@ -127,3 +127,69 @@ storyboard stacks with soft panel borders. Corrections (past rows above are left
 All other verdicts agree with the eye: t4-aisyah s42/s7/s42-text4 on v0.5.8 leak the whole clip; v0.4.27 6-step s42
 and 2-step s42 stack for the first ~2 s; every Habik, Coffee, UltraFrame and af4-aisyah-s7 clip is clean. The paper
 uses the eye verdicts for its grid columns.
+
+## iterations 07-09 — official six-section prompt, portrait and landscape (2026-12-10, tela v0.5.8, g6.2xlarge, about US$1.70)
+
+Why: Yuchao Gu (AnyFlow 2.0 first author) pointed out on 2026-12-10 that (1) our prompts use `<Picture N>` plus timed
+SHOT lines, not the six-section structure of MiniMax's official Ref2VA guide
+(huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md), and (2) every bench clip was
+portrait 768x1344, while AnyFlow's own Ref2VA evaluation is mostly landscape 1344x768.
+
+What changed: only the prompt text and `--size`. Same reference pictures (the storyboards are still portrait sheets),
+same story, quoted lines, seeds, weights, INT4 text encoder and flags as iteration-04. Prompts:
+`bench/prompts/h3guide/` (one template per case; portrait and landscape differ only in the framing
+words). The scorer now also reads `<d>[English] ...</d>` dialogue. 24 clips: AnyFlow 2.0 4-step and UltraFrame 3-step x
+Habik / Aisyah / Coffee 10 s x seeds 42, 123 x portrait, landscape. Iterations 07 and 08 ran in parallel and
+were stopped early after 8 clips each; iteration-09 ran the 8 seed-123 Aisyah/Coffee clips left over.
+
+Every clip was viewed at 1 fps. Seam scores of 3.7-7.0 on the landscape Aisyah clips are the
+ticket-window glass posts, not panels (checked at full size).
+
+| Run | Case, seed | Size | Method | Render s | Seam / open | Grid (eye) | Face p90 | Lines | Product best / coverage |
+|---|---|---|---|---|---|---|---|---|---|
+| af4-aisyah-s42-h3g-land | aisyah 42 | 1344x768 | AnyFlow 4 | 359 | 1.79 / 2.45 | clean | 0.719 / 0.654 | 5/5 | — |
+| uf3-aisyah-s42-h3g-land | aisyah 42 | 1344x768 | UltraFrame 3 | 270 | 3.71 / 7.01 | clean | 0.749 / 0.71 | 5/5 | — |
+| af4-aisyah-s42-h3g-port | aisyah 42 | 768x1344 | AnyFlow 4 | 356 | 1.81 / 3.01 | clean | 0.739 / 0.717 | 5/5 | — |
+| uf3-aisyah-s42-h3g-port | aisyah 42 | 768x1344 | UltraFrame 3 | 265 | 1.6 / 1.84 | clean | 0.728 / 0.695 | 5/5 | — |
+| af4-aisyah-s123-h3g-land | aisyah 123 | 1344x768 | AnyFlow 4 | 352 | 1.81 / 4.19 | clean | 0.743 / 0.664 | 5/5 | — |
+| uf3-aisyah-s123-h3g-land | aisyah 123 | 1344x768 | UltraFrame 3 | 264 | 3.78 / 4.33 | clean | 0.724 / 0.642 | 5/5 | — |
+| af4-aisyah-s123-h3g-port | aisyah 123 | 768x1344 | AnyFlow 4 | 351 | 1.47 / 1.37 | **part** (ghost Tex ~2 s) | 0.753 / 0.656 | 5/5 | — |
+| uf3-aisyah-s123-h3g-port | aisyah 123 | 768x1344 | UltraFrame 3 | 262 | 1.85 / 2.66 | clean | 0.742 / 0.719 | 5/5 | — |
+| af4-coffee-s42-h3g-land | coffee 42 | 1344x768 | AnyFlow 4 | 358 | 1.82 / 1.65 | clean | 0.786 | 4/4 | 2-6 s 0.77 / 1.00 |
+| uf3-coffee-s42-h3g-land | coffee 42 | 1344x768 | UltraFrame 3 | 271 | 1.66 / 1.42 | clean | 0.792 | 4/4 | 2-6 s 0.76 / 1.00 |
+| af4-coffee-s42-h3g-port | coffee 42 | 768x1344 | AnyFlow 4 | 352 | 2.2 / 2.2 | clean | 0.789 | 4/4 | 2-6 s 0.75 / 0.88 |
+| uf3-coffee-s42-h3g-port | coffee 42 | 768x1344 | UltraFrame 3 | 265 | 1.92 / 1.92 | clean | 0.797 | 4/4 | 2-6 s 0.74 / 0.88 |
+| af4-coffee-s123-h3g-land | coffee 123 | 1344x768 | AnyFlow 4 | 352 | 1.83 / 1.91 | clean | 0.795 | 4/4 | 2-6 s 0.78 / 1.00 |
+| uf3-coffee-s123-h3g-land | coffee 123 | 1344x768 | UltraFrame 3 | 264 | 1.78 / 2.14 | clean | 0.808 | 4/4 | 2-6 s 0.72 / 1.00 |
+| af4-coffee-s123-h3g-port | coffee 123 | 768x1344 | AnyFlow 4 | 354 | 2.03 / 2.41 | clean | 0.785 | 4/4 | 2-6 s 0.77 / 0.88 |
+| uf3-coffee-s123-h3g-port | coffee 123 | 768x1344 | UltraFrame 3 | 263 | 2.39 / 1.96 | clean | 0.778 | 4/4 | 2-6 s 0.73 / 0.88 |
+| af4-habik-s42-h3g-land | habik 42 | 1344x768 | AnyFlow 4 | 359 | 1.93 / 1.76 | clean | 0.69 | 3/3 | 0-5 s 0.57 / 0.50; 6.5-9.5 s 0.79 / 0.50 |
+| uf3-habik-s42-h3g-land | habik 42 | 1344x768 | UltraFrame 3 | 271 | 1.76 / 1.66 | clean | 0.674 | 3/3 | 0-5 s 0.66 / 0.90; 6.5-9.5 s 0.76 / 0.67 |
+| af4-habik-s42-h3g-port | habik 42 | 768x1344 | AnyFlow 4 | 353 | 2.14 / 2.91 | clean | 0.675 | 3/3 | 0-5 s 0.51 / 0.40; 6.5-9.5 s 0.82 / 0.67 |
+| uf3-habik-s42-h3g-port | habik 42 | 768x1344 | UltraFrame 3 | 267 | 1.81 / 2.21 | clean | 0.684 | 3/3 | 0-5 s 0.59 / 1.00; 6.5-9.5 s 0.83 / 0.67 |
+| af4-habik-s123-h3g-land | habik 123 | 1344x768 | AnyFlow 4 | 359 | 1.83 / 2.0 | clean | 0.714 | 3/3 | 0-5 s 0.57 / 0.40; 6.5-9.5 s 0.82 / 0.67 |
+| uf3-habik-s123-h3g-land | habik 123 | 1344x768 | UltraFrame 3 | 269 | 2.0 / 1.81 | clean | 0.669 | 3/3 | 0-5 s 0.69 / 0.90; 6.5-9.5 s 0.78 / 0.83 |
+| af4-habik-s123-h3g-port | habik 123 | 768x1344 | AnyFlow 4 | 353 | 2.51 / 2.77 | clean | 0.684 | 3/3 | 0-5 s 0.54 / 0.40; 6.5-9.5 s 0.85 / 0.67 |
+| uf3-habik-s123-h3g-port | habik 123 | 768x1344 | UltraFrame 3 | 267 | 1.94 / 2.31 | clean | 0.706 | 3/3 | 0-5 s 0.77 / 0.80; 6.5-9.5 s 0.79 / 0.83 |
+
+Same seed, old prompt vs six-section (AnyFlow 2.0 4-step; old rows from iterations 03/04, all 768x1344):
+
+| Case, seed | Old prompt (768x1344) | Six-section 768x1344 | Six-section 1344x768 |
+|---|---|---|---|
+| Aisyah 42 grid | panels for the first ~4 s | clean | clean |
+| Aisyah 123 grid | **panels stacked, whole clip** | ghost duplicate for the first ~2 s | clean |
+| Habik 42 bottle in hand, 0-5 s | scorer 0.00 (it04) · eye ~2/10 | scorer 0.40 · eye ~9/10 | scorer 0.50 · eye ~8/10 |
+| Habik 123 bottle in hand, 0-5 s | scorer 0.40 · eye ~6/10 | scorer 0.40 · eye ~8/10 | scorer 0.40 · eye ~9/10 |
+
+Eye = half-second frames over 0-5 s with the bottle visible in her hand. The visible
+difference is the spray close-up (shot 2): with our old prompt AnyFlow sprays from a bottle out of frame in all four old
+clips; with the six-section prompt the bottle is in her hand in frame at both seeds and both sizes. The DINOv2 coverage
+under-counts small or angled bottles in the wide opening shot, so it moves less than the eye count.
+
+Reading: the prompt format, not the aspect ratio, is the main factor. With the official format AnyFlow is clean on 11
+of 12 clips (one 2 s ghost) and keeps the bottle in hand; the old-prompt AnyFlow grid leaks and product loss in the
+paper are at least partly caused by our prompt format, so they must be reported as "with our prompt format" or redone.
+UltraFrame stays clean on all 12 and keeps the bottle (coverage 0.80-1.00). Landscape vs portrait makes no consistent
+difference on these 3 cases x 2 seeds. Speed is unchanged by the longer prompt (AnyFlow 351-359 s, UltraFrame 262-271 s
+total; encode 17-18 s). Limits: two seeds, three cases, one engine version; portrait storyboard sheets were reused for
+landscape. Comparison videos: `media/*-prompt-format.mp4`.

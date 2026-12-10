@@ -53,10 +53,13 @@ def test_identity_stats():
 def test_cases_file_is_consistent():
     root = HERE.parent
     cases = json.loads((HERE / "cases.json").read_text())["cases"]
-    assert len(cases) == 8 and len({c["id"] for c in cases}) == 8
+    assert len(cases) == 14 and len({c["id"] for c in cases}) == 14
     for c in cases:
         assert (root / c["prompt"]).is_file(), c["prompt"]
         assert (c["frames"] - 5) % 17 == 0, c["id"]
+        if "size" in c:
+            w, h = map(int, c["size"].split("x"))
+            assert w % 16 == 0 and h % 16 == 0 and {w, h} == {768, 1344}, c["id"]
         n_pictures = len(c["refs"])
         text = (root / c["prompt"]).read_text()
         assert f"<Picture {n_pictures}>" in text and f"<Picture {n_pictures + 1}>" not in text, c["id"]
@@ -103,3 +106,9 @@ def test_product_windows_inside_clip():
     for c in cases:
         for t0, t1 in c.get("product_windows", []):
             assert c["product"] is not None and 0 <= t0 < t1 <= c["frames"] / 24 + 0.5, c["id"]
+
+
+def test_quoted_lines_reads_d_tags():
+    p = 'A says, <d>[English] Okay. This is it.</d> B says, <d>[English] No sir. Thirty!</d> "ignored"'
+    assert score.quoted_lines(p) == ["Okay. This is it.", "No sir. Thirty!"]
+    assert score.quoted_lines('she says: "Howdy!"') == ["Howdy!"]

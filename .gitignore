@@ -4,3 +4,4 @@ __pycache__/
 runs-out/
 *.mp4
 assets/habik/bottle.jpg
+!media/*.mp4

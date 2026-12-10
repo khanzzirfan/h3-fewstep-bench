@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is LEILA from <Picture 2>: a confident, witty woman of about 30 with long glossy black waves, warm brown eyes and small gold hoop earrings, wearing a sharp cream trench coat over a black turtleneck.
+<Subject 2> is the perfume bottle in <Picture 3>: a bulbous pink-magenta glass bottle wrapped in a sculpted rose-gold cage set with small pink jewels, topped by an ornate rose-gold dome cap.
+<Subject 3> is the arcade location in <Picture 4>: a grand colonnade of carved honey-coloured sandstone columns and arches at golden hour.
+<Picture 1> is a storyboard reference for [Shot 1] to [Shot 5]: four panels read left to right, top to bottom, defining viewpoint, subject placement and shot order only; the panels themselves never appear in the video.
+
+summary:
+[reference generation] A five-shot, ten-second luxury fragrance video in which <Subject 1> walks through <Subject 3> holding <Subject 2>, sprays it, turns a passing gentleman's head, and delivers a deadpan punchline to camera. <Picture 1> plans the shot order and framing; <Subject 1>, <Subject 2> and <Subject 3> keep their reference appearance in every shot.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3], [Shot 5]): fully_preserved - her face, black waves, gold hoops, cream trench coat and black turtleneck are retained.
+<Subject 2> (appears in [Shot 1], [Shot 2], [Shot 4]): fully_preserved - the pink-magenta glass, rose-gold cage, pink jewels and dome cap keep their exact shape and colour.
+<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3], [Shot 4], [Shot 5]): fully_preserved - the honey sandstone columns, arches and golden-hour light are retained.
+<Picture 1>: weak_reference - only shot order, viewpoint and subject placement are followed; no grid, panel, border or gutter is ever visible.
+
+detailed_description:
+The target video is a real creator's handheld UGC clip shot like a luxury fragrance film, composed for a horizontal 16:9 landscape frame, with warm sandstone tones, low golden sun flaring between columns, shallow depth of field and gentle handheld sway. Every shot is one single full-frame image; there are no on-screen text, subtitles, captions or watermark.
+[Shot 1] A wide selfie-angle shot inside <Subject 3>, the honey-coloured sandstone arcade, with columns receding behind. The wide frame places her on the left third with the colonnade stretching across the width. <Subject 1> (S1), the woman with long glossy black waves, gold hoop earrings and a cream trench coat over a black turtleneck, walks toward the camera under the arches. The rose-gold dome cap of <Subject 2> glints between her fingers. She smirks and says in a warm, dry, playful voice, <d>[English] Okay. This is the one strangers stop me for.</d>
+[Shot 2] At 00:02.000, the shot cuts to a macro close-up, backlit by the low sun. The wide frame holds the face and shoulders on one third with soft background across the rest. <Subject 1> (S1) holds <Subject 2>, its pink-magenta glass and rose-gold cage catching the light, and sprays once on the side of her neck; the fine mist glows gold. Eyes half closed, she says softly, <d>[English] Rose, oud... and a little trouble.</d>
+[Shot 3] At 00:04.000, the shot cuts to a medium shot looking down <Subject 3>. The wide frame places the subject on one third with the surroundings visible across the width. <Subject 1> stands in the foreground. Behind her an elegant grey-haired gentleman with a moustache, in a tweed three-piece suit and flat cap, stops mid-step, closes his eyes, breathes in and tips his cap to her. <Subject 1> says nothing and raises one eyebrow.
+[Shot 4] At 00:06.000, the shot cuts to <Subject 2> alone, standing upright on the sun-warmed carved stone base of a column of <Subject 3>. The wide frame places the object on one third with the setting visible beside it. Low golden light pours through the arch behind it and the rose-gold cage glows. The camera pushes in slowly. Only footsteps walking away on stone are heard.
+[Shot 5] At 00:08.000, the shot cuts back to a selfie angle. The wide frame holds the face and shoulders on one third with soft background across the rest. <Subject 1> (S1) leans into the lens, deadpan, then breaks into a grin and says, <d>[English] See? Every. Single. Time.</d>
+
+overall_soundscape:
+Footsteps on stone and soft open-air street ambience under the arcade continue throughout the video.
+
+non_diegetic_music:
+N/A

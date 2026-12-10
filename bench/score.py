@@ -69,7 +69,9 @@ def grid_leak(scores: list[float], threshold: float = SEAM_LEAK, opening: int = 
 
 
 def quoted_lines(prompt: str) -> list[str]:
-    return [m.strip() for m in re.findall(r'"([^"]+)"', prompt) if m.strip()]
+    tagged = re.findall(r"<d>\[[^\]]*\]\s*(.*?)</d>", prompt, re.S)  # MiniMax six-section prompts
+    found = tagged or re.findall(r'"([^"]+)"', prompt)
+    return [m.strip() for m in found if m.strip()]
 
 
 _ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen " \

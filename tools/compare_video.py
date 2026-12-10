@@ -140,7 +140,9 @@ def main(spec_path, out):
             cmd += ["-i", p["clip"]]
         chain, last = [], "0:v"
         for i, (x, y, w, h) in enumerate(boxes):
-            chain.append(f"[{i + 1}:v]scale={w}:{h},setsar=1[p{i}]")
+            # Letterbox: a landscape clip keeps its shape inside a portrait panel box (portrait clips fill it).
+            chain.append(f"[{i + 1}:v]scale={w}:{h}:force_original_aspect_ratio=decrease,"
+                         f"pad={w}:{h}:(ow-iw)/2:(oh-ih)/2:color=0x0d1117,setsar=1[p{i}]")
             chain.append(f"[{last}][p{i}]overlay={x}:{y}:shortest=0[o{i}]")
             last = f"o{i}"
         grid = os.path.join(tmp, "grid.mp4")
