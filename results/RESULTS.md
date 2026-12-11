@@ -130,10 +130,10 @@ uses the eye verdicts for its grid columns.
 
 ## iterations 07-09 — official six-section prompt, portrait and landscape (2026-12-10, tela v0.5.8, g6.2xlarge, about US$1.70)
 
-Why: Yuchao Gu (AnyFlow 2.0 first author) pointed out on 2026-12-10 that (1) our prompts use `<Picture N>` plus timed
+Why (ablation): (1) our prompts use `<Picture N>` plus timed
 SHOT lines, not the six-section structure of MiniMax's official Ref2VA guide
 (huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md), and (2) every bench clip was
-portrait 768x1344, while AnyFlow's own Ref2VA evaluation is mostly landscape 1344x768.
+portrait 768x1344; landscape 1344x768 is the other common size.
 
 What changed: only the prompt text and `--size`. Same reference pictures (the storyboards are still portrait sheets),
 same story, quoted lines, seeds, weights, INT4 text encoder and flags as iteration-04. Prompts:

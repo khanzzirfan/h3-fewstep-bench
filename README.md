@@ -14,10 +14,10 @@ leak, identity, spoken lines and whether a hand-held product stays on screen.
 
 ## Update 2026-12-10: the prompt format changes the AnyFlow result
 
-Yuchao Gu (AnyFlow 2.0) pointed out that our prompts use `<Picture N>` with timed SHOT lines rather than the
-six-section structure in MiniMax's official
+Ablation: our prompts use `<Picture N>` with timed SHOT lines rather than the six-section structure in MiniMax's
+official
 [Ref2VA prompt guide](https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md),
-and that all our clips are portrait (768x1344), while AnyFlow's own evaluation is mostly landscape (1344x768). We reran
+and all our clips were portrait (768x1344); landscape (1344x768) is the other common size. We reran
 AnyFlow 2.0 4-step and UltraFrame 3-step on Habik, Aisyah/Tex and Coffee at seeds 42 and 123, using the six-section
 prompt in both sizes. That makes 24 clips, and every one was checked by eye. The pictures, story, lines, weights and
 flags did not change. Prompts are in [`bench/prompts/h3guide/`](bench/prompts/h3guide/), and the run lists are

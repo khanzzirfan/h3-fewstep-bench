@@ -1,5 +1,5 @@
 {
- "notes": "iteration-08: Yuchao Gu (AnyFlow 2.0 author) feedback 2026-12-10. MiniMax official Ref2VA six-section prompts (docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md), landscape 1344x768. AnyFlow 4-step vs UltraFrame 3-step, Habik/Aisyah/Coffee 10 s, seeds 42+123, INT4 text, tela v0.5.8, g6.2xlarge L4. Same reference pictures as before (portrait storyboards).",
+ "notes": "iteration-08: prompt-format ablation, 2026-12-10. MiniMax official Ref2VA six-section prompts (docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md), landscape 1344x768. AnyFlow 4-step vs UltraFrame 3-step, Habik/Aisyah/Coffee 10 s, seeds 42+123, INT4 text, tela v0.5.8, g6.2xlarge L4. Same reference pictures as before (portrait storyboards).",
  "base": [
   "--checkpoint",
   "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
